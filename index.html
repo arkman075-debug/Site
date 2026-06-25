@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mayank | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<style>
+:root{--primary:#00bfff;--secondary:#7c3aed;--accent:#00ffff;--bg:#050816;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;overflow-x:hidden}
+body:before{content:'';position:fixed;inset:0;background:linear-gradient(-45deg,#020617,#0f172a,var(--primary),var(--secondary),#020617);background-size:400% 400%;animation:bg 15s ease infinite;z-index:-5}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.aurora{position:fixed;inset:0;z-index:-4;filter:blur(120px);background:radial-gradient(circle at 20% 20%,rgba(0,255,255,.25),transparent 35%),radial-gradient(circle at 80% 40%,rgba(255,0,255,.25),transparent 35%)}
+#particles-js{position:fixed;inset:0;z-index:-3}
+.cursor-glow{position:fixed;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(0,255,255,.2),transparent 70%);pointer-events:none;transform:translate(-50%,-50%);z-index:-2}
+.navbar{position:fixed;top:20px;right:20px;display:flex;gap:18px;padding:12px 20px;border-radius:50px;background:rgba(255,255,255,.08);backdrop-filter:blur(15px);z-index:9999}
+.navbar a{color:#fff;text-decoration:none}
+#scrollToggle,#themeToggle{position:fixed;z-index:9999;padding:12px 18px;border:none;border-radius:30px;background:rgba(255,255,255,.08);color:white;backdrop-filter:blur(15px);cursor:pointer}
+#scrollToggle{top:20px;left:20px}
+#themeToggle{top:20px;left:210px}
+.container{width:90%;max-width:1200px;margin:auto}
+section{padding:100px 0}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
+.profile-pic{width:240px;height:240px;margin:auto auto 30px;border-radius:50%;padding:6px;background:linear-gradient(45deg,var(--accent),var(--primary),var(--secondary));background-size:300% 300%;animation:borderFlow 6s linear infinite;box-shadow:0 0 30px var(--accent)}
+.profile-pic img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid #050816}
+@keyframes borderFlow{from{background-position:0%}to{background-position:300%}}
+.hero h1{font-size:5rem;background:linear-gradient(90deg,var(--accent),#fff,var(--primary));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-description{max-width:900px;margin:25px auto;line-height:1.9;color:#d6d6d6}
+.hero-btn{display:inline-block;padding:14px 28px;background:var(--primary);color:#fff;text-decoration:none;border-radius:30px}
+.section-title{text-align:center;font-size:2.7rem;margin-bottom:40px;color:var(--accent)}
+.card{background:rgba(255,255,255,.05);backdrop-filter:blur(15px);padding:30px;border-radius:25px;border:1px solid rgba(255,255,255,.1);transition:.4s}
+.card:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 0 25px var(--accent)}
+.skills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.skill{padding:10px 18px;background:rgba(255,255,255,.08);border-radius:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.timeline{border-left:3px solid var(--accent);padding-left:25px}
+.timeline-item{margin-bottom:25px}
+footer{text-align:center;padding:30px}
+@media(max-width:768px){.hero h1{font-size:3rem}.navbar{display:none}}
+</style>
+</head>
+<body>
+<button id="scrollToggle">⏸ Stop Auto Scroll</button>
+<button id="themeToggle">🎨 Change Theme</button>
+
+<nav class="navbar">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="aurora"></div>
+<div id="particles-js"></div>
+<div class="cursor-glow"></div>
+
+<section class="hero">
+<div class="container">
+<div class="profile-pic"><img src="profile.jpeg" alt="Profile"></div>
+<h1>MAYANK </h1>
+<p class="hero-description">Passionate and highly motivated aspiring Web Developer with a strong enthusiasm for technology, programming, and creating modern digital experiences. Dedicated to continuously learning new technologies, improving problem-solving abilities, and transforming ideas into functional, user-friendly web applications.</p>
+<a class="hero-btn" href="#about">Explore Portfolio</a>
+</div>
+</section>
+
+<section id="about"><div class="container"><h2 class="section-title">About Me</h2><div class="card">Driven and ambitious individual currently pursuing higher education while actively building a strong foundation in web development, programming, and modern technology.</div></div></section>
+
+<section id="skills"><div class="container"><h2 class="section-title">Skills</h2><div class="skills"><div class="skill">HTML</div><div class="skill">CSS</div><div class="skill">JavaScript</div><div class="skill">MySQL</div><div class="skill">MongoDB</div><div class="skill">VS Code</div><div class="skill">Problem Solving</div></div></div></section>
+
+<section id="education"><div class="container"><h2 class="section-title">Education</h2><div class="card timeline"><div class="timeline-item"><h3>Bachelor of Arts</h3><p>School of Open Learning Delhi</p></div><div class="timeline-item"><h3>Advanced Computing Course</h3><p>Swami Vivekanand Coaching</p></div></div></div></section>
+
+<section id="projects"><div class="container"><h2 class="section-title">Projects</h2><div class="grid"><div class="card">Portfolio Website</div><div class="card">JavaScript Applications</div><div class="card">Learning Projects</div></div></div></section>
+
+<section id="contact"><div class="container"><h2 class="section-title">Contact</h2><div class="card"><p>📍 Narela, Delhi</p><p>📞 9958930281</p><p>✉ mayanksood9958@gmail.com</p></div></div></section>
+
+<footer>© 2026 Mayank |  Portfolio</footer>
+
+<script>
+const glow=document.querySelector('.cursor-glow');
+window.addEventListener('mousemove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';});
+
+tsParticles.load("particles-js",{particles:{number:{value:80},size:{value:2},move:{speed:1},links:{enable:true,distance:150}}});
+
+ScrollReveal().reveal('.card,.section-title',{distance:'80px',duration:1000,origin:'bottom'});
+
+let autoScroll=true;
+document.getElementById('scrollToggle').onclick=()=>{
+autoScroll=!autoScroll;
+document.getElementById('scrollToggle').textContent=autoScroll?'⏸ Stop Auto Scroll':'▶ Start Auto Scroll';
+};
+function loop(){if(autoScroll){window.scrollBy(0,1);if(window.innerHeight+window.scrollY>=document.body.offsetHeight){window.scrollTo({top:0,behavior:'smooth'});}}requestAnimationFrame(loop)}loop();
+
+const themes=[
+['#00bfff','#7c3aed','#00ffff'],
+['#ff4d4d','#ff9800','#ffd700'],
+['#00c853','#64dd17','#76ff03'],
+['#e91e63','#9c27b0','#ff4081']
+];
+let idx=0;
+document.getElementById('themeToggle').onclick=()=>{
+idx=(idx+1)%themes.length;
+document.documentElement.style.setProperty('--primary',themes[idx][0]);
+document.documentElement.style.setProperty('--secondary',themes[idx][1]);
+document.documentElement.style.setProperty('--accent',themes[idx][2]);
+};
+</script>
+</body>
+</html>
